@@ -1,0 +1,239 @@
+{
+  "analysis": {
+    "n_observed": 2456,
+    "n_high_fitness_gt_1": 498,
+    "best_observed_fitness": 8.76196565571,
+    "top_variants": [
+      {
+        "variant": "FWAA",
+        "fitness": 8.762
+      },
+      {
+        "variant": "FYAA",
+        "fitness": 8.0452
+      },
+      {
+        "variant": "VAAA",
+        "fitness": 6.2011
+      },
+      {
+        "variant": "VWAA",
+        "fitness": 6.1238
+      },
+      {
+        "variant": "IWGF",
+        "fitness": 5.772
+      },
+      {
+        "variant": "LNCA",
+        "fitness": 5.7382
+      },
+      {
+        "variant": "FHAA",
+        "fitness": 5.6655
+      },
+      {
+        "variant": "FYGN",
+        "fitness": 5.4949
+      },
+      {
+        "variant": "VSAA",
+        "fitness": 5.446
+      },
+      {
+        "variant": "FYGA",
+        "fitness": 5.4406
+      }
+    ],
+    "site_enrichment_top5": {
+      "39": [
+        {
+          "aa": "V",
+          "freq_in_high": 0.261,
+          "freq_overall": 0.4495,
+          "enrichment": 0.581,
+          "n_high": 130
+        },
+        {
+          "aa": "F",
+          "freq_in_high": 0.1526,
+          "freq_overall": 0.0489,
+          "enrichment": 3.123,
+          "n_high": 76
+        },
+        {
+          "aa": "I",
+          "freq_in_high": 0.1325,
+          "freq_overall": 0.0444,
+          "enrichment": 2.986,
+          "n_high": 66
+        },
+        {
+          "aa": "L",
+          "freq_in_high": 0.1205,
+          "freq_overall": 0.0415,
+          "enrichment": 2.901,
+          "n_high": 60
+        },
+        {
+          "aa": "M",
+          "freq_in_high": 0.0582,
+          "freq_overall": 0.0314,
+          "enrichment": 1.857,
+          "n_high": 29
+        }
+      ],
+      "40": [
+        {
+          "aa": "Y",
+          "freq_in_high": 0.1988,
+          "freq_overall": 0.0554,
+          "enrichment": 3.59,
+          "n_high": 99
+        },
+        {
+          "aa": "W",
+          "freq_in_high": 0.1707,
+          "freq_overall": 0.0489,
+          "enrichment": 3.493,
+          "n_high": 85
+        },
+        {
+          "aa": "H",
+          "freq_in_high": 0.1305,
+          "freq_overall": 0.0407,
+          "enrichment": 3.206,
+          "n_high": 65
+        },
+        {
+          "aa": "F",
+          "freq_in_high": 0.1185,
+          "freq_overall": 0.0399,
+          "enrichment": 2.969,
+          "n_high": 59
+        },
+        {
+          "aa": "D",
+          "freq_in_high": 0.0663,
+          "freq_overall": 0.4401,
+          "enrichment": 0.151,
+          "n_high": 33
+        }
+      ],
+      "41": [
+        {
+          "aa": "G",
+          "freq_in_high": 0.8996,
+          "freq_overall": 0.5566,
+          "enrichment": 1.616,
+          "n_high": 448
+        },
+        {
+          "aa": "A",
+          "freq_in_high": 0.0542,
+          "freq_overall": 0.0322,
+          "enrichment": 1.686,
+          "n_high": 27
+        },
+        {
+          "aa": "F",
+          "freq_in_high": 0.0181,
+          "freq_overall": 0.0261,
+          "enrichment": 0.694,
+          "n_high": 9
+        },
+        {
+          "aa": "C",
+          "freq_in_high": 0.01,
+          "freq_overall": 0.0236,
+          "enrichment": 0.425,
+          "n_high": 5
+        },
+        {
+          "aa": "L",
+          "freq_in_high": 0.008,
+          "freq_overall": 0.0236,
+          "enrichment": 0.34,
+          "n_high": 4
+        }
+      ],
+      "54": [
+        {
+          "aa": "V",
+          "freq_in_high": 0.2108,
+          "freq_overall": 0.4593,
+          "enrichment": 0.459,
+          "n_high": 105
+        },
+        {
+          "aa": "A",
+          "freq_in_high": 0.1647,
+          "freq_overall": 0.0493,
+          "enrichment": 3.342,
+          "n_high": 82
+        },
+        {
+          "aa": "M",
+          "freq_in_high": 0.1627,
+          "freq_overall": 0.0493,
+          "enrichment": 3.301,
+          "n_high": 81
+        },
+        {
+          "aa": "C",
+          "freq_in_high": 0.1165,
+          "freq_overall": 0.0379,
+          "enrichment": 3.076,
+          "n_high": 58
+        },
+        {
+          "aa": "F",
+          "freq_in_high": 0.1084,
+          "freq_overall": 0.0399,
+          "enrichment": 2.717,
+          "n_high": 54
+        }
+      ]
+    }
+  },
+  "hypothesis": {
+    "preferred_amino_acids": {
+      "39": [
+        "F",
+        "I",
+        "L",
+        "M"
+      ],
+      "40": [
+        "Y",
+        "W",
+        "H",
+        "F"
+      ],
+      "41": [
+        "G",
+        "A"
+      ],
+      "54": [
+        "A",
+        "M",
+        "C",
+        "F"
+      ]
+    },
+    "hypotheses": [
+      "位点39优先引入芳香/疏水残基 F/I/L/M：F、I、L、M 在 high-fitness 中的富集分别为3.123、2.986、2.901、1.857；且最高适应度变体 FWAA（8.762）和 FYAA（8.0452）均携带 F39，提示 F39 可与位点40的芳香残基产生有利组合。",
+      "位点40优先探索芳香/极性残基 Y/W/H/F：Y、W、H、F 的富集分别为3.59、3.493、3.206、2.969；结合 FWAA（W40，8.762）与 FYAA（Y40，8.0452），下一轮应重点测试 Y/W 与 F39 的组合，并保留 H/F 作为扩展。",
+      "位点41应主要保持 G 或尝试 A：G 在 high-fitness 中频率0.8996（n_high=448，富集1.616），A 富集1.686（n_high=27），而 C/L 富集仅0.425/0.34；因此优先构建 G/A 背景，避免大量引入其他氨基酸。",
+      "位点54优先测试 A/M/C/F：其 high-fitness 富集分别为3.342、3.301、3.076、2.717，均显著高于野生型 V 的0.459；最高变体 FWAA 使用 A54，提示 A/M/C/F 可能替代 V54 并与 F39/Y40 或 F39/W40 组合。",
+      "下一轮可围绕 F39+Y40/W40/H40+F40 与 G41/A41 及 A54/M54/C54/F54 进行聚焦组合库，并以 FWAA（8.762）、FYAA（8.0452）及 IWGF（5.772）作为正对照，检验高适应度组合的可迁移性和潜在上位效应。"
+    ],
+    "constraints": [
+      "限制位点41的氨基酸多样性，优先 G/A；避免将 C、L 等低富集残基作为该位点主库，因为其富集仅0.425和0.34。",
+      "不要简单以总体频率选择39/54位点：V39 和 V54 的总体频率分别约0.4495/0.4593，但在 high-fitness 中富集仅0.581/0.459，应优先测试富集更高的替代残基。",
+      "位点39/40组合应以 F39 与 Y/W/H/F40 为优先主线，但需保留少量 V/I/L/M39 与 F/I/H40 作为对照，以覆盖 VAAA（6.2011）和 VWAA（6.1238）等仍高适应度的 V39 背景。",
+      "组合空间存在未观测变体，当前仅基于 n_observed=2456、n_high_fitness_gt_1=498 的统计富集和 top_variants 相关性，需在下一轮实验中保留野生型/亲本及已知 top 变体对照并用适应度实测验证，不应把富集直接等同于因果效应。"
+    ],
+    "source": "llm:deepseek-v4-flash"
+  }
+}

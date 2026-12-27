@@ -1,0 +1,206 @@
+{
+  "false_positives_high_pred_low_true": [
+    {
+      "strategy": "agent",
+      "round": 2,
+      "variant": "TWGW",
+      "mutations": "V39T/D40W/V54W",
+      "predicted_fitness": 2.8308733077893384,
+      "true_fitness_virtual_assay": 0.205562501108
+    },
+    {
+      "strategy": "greedy",
+      "round": 2,
+      "variant": "TYGW",
+      "mutations": "V39T/D40Y/V54W",
+      "predicted_fitness": 2.611542317776064,
+      "true_fitness_virtual_assay": 0.0446182172948
+    },
+    {
+      "strategy": "greedy",
+      "round": 2,
+      "variant": "TWGW",
+      "mutations": "V39T/D40W/V54W",
+      "predicted_fitness": 2.727151788475404,
+      "true_fitness_virtual_assay": 0.205562501108
+    },
+    {
+      "strategy": "greedy",
+      "round": 2,
+      "variant": "TYGS",
+      "mutations": "V39T/D40Y/V54S",
+      "predicted_fitness": 2.8617126490956832,
+      "true_fitness_virtual_assay": 0.384882980799
+    },
+    {
+      "strategy": "agent",
+      "round": 2,
+      "variant": "TYGW",
+      "mutations": "V39T/D40Y/V54W",
+      "predicted_fitness": 2.5205454615511176,
+      "true_fitness_virtual_assay": 0.0446182172948
+    },
+    {
+      "strategy": "agent_no_knowledge",
+      "round": 2,
+      "variant": "TYGS",
+      "mutations": "V39T/D40Y/V54S",
+      "predicted_fitness": 2.673483844160982,
+      "true_fitness_virtual_assay": 0.384882980799
+    },
+    {
+      "strategy": "agent",
+      "round": 2,
+      "variant": "TYGS",
+      "mutations": "V39T/D40Y/V54S",
+      "predicted_fitness": 2.6229120840981857,
+      "true_fitness_virtual_assay": 0.384882980799
+    },
+    {
+      "strategy": "agent_no_knowledge",
+      "round": 1,
+      "variant": "TWGW",
+      "mutations": "V39T/D40W/V54W",
+      "predicted_fitness": 2.3172505066615936,
+      "true_fitness_virtual_assay": 0.205562501108
+    },
+    {
+      "strategy": "greedy",
+      "round": 2,
+      "variant": "TWGS",
+      "mutations": "V39T/D40W/V54S",
+      "predicted_fitness": 2.1205344618382695,
+      "true_fitness_virtual_assay": 0.164450000887
+    },
+    {
+      "strategy": "agent_no_knowledge",
+      "round": 2,
+      "variant": "TYGA",
+      "mutations": "V39T/D40Y/V54A",
+      "predicted_fitness": 2.203892768229763,
+      "true_fitness_virtual_assay": 0.306772172908
+    }
+  ],
+  "true_top20_and_their_predicted_ranks": [
+    {
+      "variant": "FWAA",
+      "true_fitness": 8.76196565571,
+      "predicted_fitness": 0.3215073997671747,
+      "predicted_rank_in_candidate_pool": 2309
+    },
+    {
+      "variant": "FYAA",
+      "true_fitness": 8.04515200416,
+      "predicted_fitness": 0.4430790738746086,
+      "predicted_rank_in_candidate_pool": 1575
+    },
+    {
+      "variant": "ANCA",
+      "true_fitness": 7.55686908836,
+      "predicted_fitness": 0.20132522506651482,
+      "predicted_rank_in_candidate_pool": 4138
+    },
+    {
+      "variant": "FWCA",
+      "true_fitness": 7.55466318627,
+      "predicted_fitness": 0.531926054367947,
+      "predicted_rank_in_candidate_pool": 1235
+    },
+    {
+      "variant": "FWLG",
+      "true_fitness": 7.31265639682,
+      "predicted_fitness": 0.3436218043469985,
+      "predicted_rank_in_candidate_pool": 2144
+    },
+    {
+      "variant": "WWCA",
+      "true_fitness": 7.28233277004,
+      "predicted_fitness": 0.4746357471167626,
+      "predicted_rank_in_candidate_pool": 1447
+    },
+    {
+      "variant": "LWCA",
+      "true_fitness": 7.22866005298,
+      "predicted_fitness": 0.5267485513644802,
+      "predicted_rank_in_candidate_pool": 1250
+    },
+    {
+      "variant": "YYAA",
+      "true_fitness": 6.98133337097,
+      "predicted_fitness": 0.42148932346605444,
+      "predicted_rank_in_candidate_pool": 1666
+    },
+    {
+      "variant": "FFAA",
+      "true_fitness": 6.92825718021,
+      "predicted_fitness": 0.31407044835363707,
+      "predicted_rank_in_candidate_pool": 2366
+    },
+    {
+      "variant": "WWLG",
+      "true_fitness": 6.87794904259,
+      "predicted_fitness": 0.5185765398565881,
+      "predicted_rank_in_candidate_pool": 1281
+    },
+    {
+      "variant": "WWLC",
+      "true_fitness": 6.85754319766,
+      "predicted_fitness": 0.28954620832297684,
+      "predicted_rank_in_candidate_pool": 2632
+    },
+    {
+      "variant": "WWLT",
+      "true_fitness": 6.68972969433,
+      "predicted_fitness": 0.447778926964653,
+      "predicted_rank_in_candidate_pool": 1552
+    },
+    {
+      "variant": "FWAG",
+      "true_fitness": 6.50947920176,
+      "predicted_fitness": 0.3981550620374588,
+      "predicted_rank_in_candidate_pool": 1798
+    },
+    {
+      "variant": "FYAG",
+      "true_fitness": 6.50002805229,
+      "predicted_fitness": 0.5339215695368337,
+      "predicted_rank_in_candidate_pool": 1228
+    },
+    {
+      "variant": "AYCA",
+      "true_fitness": 6.49577503502,
+      "predicted_fitness": 0.3080630712332476,
+      "predicted_rank_in_candidate_pool": 2429
+    },
+    {
+      "variant": "LWLG",
+      "true_fitness": 6.44246985704,
+      "predicted_fitness": 0.27795619310035213,
+      "predicted_rank_in_candidate_pool": 2771
+    },
+    {
+      "variant": "AWCA",
+      "true_fitness": 6.367166701,
+      "predicted_fitness": 0.21417590951273185,
+      "predicted_rank_in_candidate_pool": 3841
+    },
+    {
+      "variant": "WWFG",
+      "true_fitness": 6.34349747898,
+      "predicted_fitness": 0.659873809040325,
+      "predicted_rank_in_candidate_pool": 949
+    },
+    {
+      "variant": "WWLA",
+      "true_fitness": 6.29108287389,
+      "predicted_fitness": 0.3973366578511309,
+      "predicted_rank_in_candidate_pool": 1803
+    },
+    {
+      "variant": "WWFV",
+      "true_fitness": 6.27494649523,
+      "predicted_fitness": 0.3669653192434052,
+      "predicted_rank_in_candidate_pool": 1971
+    }
+  ]
+}
