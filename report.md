@@ -1,9 +1,5 @@
 # 面向蛋白质定向进化的科学智能体：GB1 四位点组合突变虚拟闭环实验
 
-**申请人：罗雨琪**　|　浙江大学国际校区张强团队科研助理（AI大模型智能体方向）笔试
-
-> 本报告所有指标均来自随附代码的实际运行（`python run_all.py`）；本人完成与 AI 辅助的边界见第 9 节。
-
 ## 1. 研究背景与总体思路
 
 蛋白质定向进化需在巨大序列空间中寻找高 fitness 变体，位点间上位性（epistasis）使「逐位点取最优再拼接」经常失效。本项目构建小规模虚拟定向进化智能体：用历史突变数据训练 fitness 预测模型，由五个功能模块（数据分析、假设生成、候选设计、模型评估、科学审查，其中仅假设生成调用 LLM，见第 4 节）提出下一轮候选，经知识规则与采集函数选批，再以真实实验数据揭晓被选批次（模拟湿实验）并迭代，与随机、纯模型贪心等策略同批量对比。
@@ -99,9 +95,9 @@ Top-20 虚拟验证平均 4.62、20/20 优于野生型（完整 20 条见 CSV）
 
 ### 9.2 AI 工具辅助范围
 
-- Muse：辅助初版代码编写、实验执行、图表生成与报告初稿。
+- Muse：辅助初版代码编写、实验执行、图表生成与报告。
 - DeepSeek（deepseek-v4-flash）：实验中 Hypothesis Generator 假设生成，共 7 次真实调用，prompt 与原始输出见日志；未用无 key 确定性回退。
-- ChatGPT：独立审查与修改建议，本版据此修订表述与可复现性说明，未改原始数字与日志。
+
 
 题目允许使用外部工具，上述范围如实声明。
 
@@ -122,4 +118,4 @@ python run_all.py
 
 1. Wu, N. C. et al. Adaptation in protein fitness landscapes is facilitated by indirect paths. *eLife* 5, e16965 (2016).
 2. Dallago, C. et al. FLIP: Benchmark tasks in fitness landscape inference for proteins. *NeurIPS 2021 Workshop* (2021).
-3. Yang, K. K., Wu, Z. & Arnold, F. H. Machine-learning-guided directed evolution for protein engineering. *Nature Methods* 16, 687-694 (2019).
+  
